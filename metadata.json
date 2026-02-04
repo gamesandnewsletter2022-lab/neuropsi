@@ -1,0 +1,9 @@
+{
+  "name": "NeuroPsiq - Sistema Unificado",
+  "description": "Sistema avançado de gestão clínica neuropsicológica e psiquiátrica com IA local (Gemini), prontuário tabulado, cálculos de testes e telemedicina.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
